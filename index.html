@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4A6B4F">
+  <meta name="description" content="El Haqi — kopi spesialti, roti panggang segar, dan suasana hangat di jantung kota.">
+  <title>El Haqi Kasir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mali:wght@700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="css/style.css?v=3.1">
+  <link rel="stylesheet" href="css/modul.css?v=3.1">
+</head>
+<body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="topbar" id="topbar"></header>
+
+  <div class="layout" id="layout">
+    <aside class="sidebar" id="sidebar" aria-label="Navigasi staf" hidden></aside>
+    <main class="main" id="main" tabindex="-1"></main>
+  </div>
+
+  <nav class="bottomnav" id="bottomnav" aria-label="Navigasi cepat" hidden></nav>
+
+  <div class="overlay" id="overlay" onclick="closeOverlays()"></div>
+  <aside class="drawer" id="drawer" aria-label="Keranjang pesanan" aria-hidden="true"></aside>
+  <div class="modal-root" id="modal-root"></div>
+  <div class="toast-stack" id="toasts" aria-live="polite"></div>
+
+  <script src="js/config.js?v=3.1"></script>
+  <script src="js/app.js?v=3.1"></script>
+  <script src="js/modul.js?v=3.1"></script>
+  <script src="js/struk.js?v=3.1"></script>
+  <script>init();</script>
+</body>
+</html>

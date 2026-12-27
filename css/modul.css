@@ -1,0 +1,21 @@
+.qr-box { display: flex; justify-content: center; margin: 10px 0; }
+.qr-box img { width: 180px; height: 180px; image-rendering: pixelated; background: #fff; padding: 8px; border-radius: 12px; }
+.qr-meja { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; margin-top: 14px; }
+.qr-meja figure { margin: 0; background: #fff; color: #111; border: 1px solid var(--line); border-radius: 14px; padding: 12px; text-align: center; break-inside: avoid; }
+.qr-meja img { width: 100%; max-width: 150px; image-rendering: pixelated; }
+#reader { width: 100%; max-width: 360px; margin: 0 auto; border-radius: 12px; overflow: hidden; }
+.mrow { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.struk pre { margin: 0; white-space: pre; overflow-x: auto; font: inherit; }
+@media print {
+  body.printing-qr * { visibility: hidden !important; }
+  body.printing-qr .qr-meja, body.printing-qr .qr-meja * { visibility: visible !important; }
+  body.printing-qr .qr-meja { position: absolute; left: 0; top: 0; width: 100%; grid-template-columns: repeat(3, 1fr); }
+}
+
+/* HP: navigasi memakai bar bawah; menu samping disembunyikan dan konten tidak melebar */
+@media (max-width: 899px) {
+  .sidebar { display: none; }
+  .is-staff .layout { grid-template-columns: minmax(0, 1fr); }
+  .is-staff .main { width: 100%; min-width: 0; }
+}
+@media (min-width: 900px) { .hp-saja { display: none !important; } }
