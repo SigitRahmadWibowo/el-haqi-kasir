@@ -725,12 +725,10 @@ async function kirimPesanan() {
     openModal('Pesanan Terkirim', `
       <p class="muted" style="text-align:center">Tunjukkan kode ini ke kasir untuk pembayaran.</p>
       <div class="kode-big" aria-label="Kode akses ${esc(dd.kode_akses)}">${esc(dd.kode_akses)}</div>
-      <div class="qr-box" data-qr="EH:${esc(dd.kode_akses)}"></div>
       <p class="muted" style="text-align:center">Status pesanan dapat dipantau dengan kode tersebut.</p>`,
       `<button class="btn btn-ghost" onclick="closeModal();go('lacak')">Lacak Pesanan</button>
        <button class="btn btn-primary" onclick="closeModal()">Selesai</button>`);
     AppState.track = null;
-    isiQr();
   });
   btn.disabled = false;
   if (!d) return;
